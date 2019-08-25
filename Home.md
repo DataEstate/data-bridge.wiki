@@ -28,8 +28,7 @@ The application will perform a sync based on the configurations defined in the p
 * Install all the required dependencies. 
 * Run it like this:
 
-```
-#!shell
+```bash
 
 python3 data-bridge.py --profile {profilefile.file}
 ```
