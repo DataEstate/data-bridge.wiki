@@ -7,13 +7,12 @@ Data Bridge is a Python3 application designed to transfer data from various data
 A command usually looks like this: 
 
 
-```
-#!shell
+```shell
 
 python3 data-bridge.py --profile profilefile.json
 ```
 
-The application will perform a sync based on the configurations defined in the profile json. The JSON file comprises of two main objects: **source** and **dest**. The app will first perform a query based on the source configuration. It'll then iterate through the results one row at a time, and perform the query defined in the **dest** config. To read more about how this works, please see [profile](https://bitbucket.org/dataestate/data-bridge/wiki/Profile).
+The application will perform a sync based on the configurations defined in the profile json. The JSON file comprises of two main objects: **source** and **dest**. The app will first perform a query based on the source configuration. It'll then iterate through the results one row at a time, and perform the query defined in the **dest** config. To read more about how this works, please see [profile](https://github.com/DataEstate/data-bridge/wiki/Profiles).
 
 ## Requirements ##
 * MongoDB v4.0 
